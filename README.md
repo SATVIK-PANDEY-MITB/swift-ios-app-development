@@ -1,70 +1,29 @@
 # 🚀 Swift Lab
 
-This repository contains:
+A collection of Swift projects, code samples, and learning experiments.
 
-📱 Xcode Projects (.xcodeproj)
+## 📦 Repository Contents
 
+- 📱 Xcode projects (`.xcodeproj`)
+- 💻 Standalone Swift source files (`.swift`)
+- 🧪 Swift Playgrounds and experimental code
 
-💻 Standalone Swift Code Files
+## ▶️ Run an Xcode Project
 
+1. Open the `.xcodeproj` file in Xcode.
+2. Select an iOS simulator or a connected Apple device.
+3. Open the storyboard or Swift file to explore the interface and code.
+4. Click **Run** (`▶`) to build and simulate the app.
 
+## 💻 Run a Standalone Swift File
 
-## 📂 How to Run Xcode Projects
+### Option 1: Xcode
 
+1. Open the Swift file in Xcode.
+2. Add it to a Swift project or Playground.
+3. Click **Run**.
 
-Open the .xcodeproj file using Xcode
+### Option 2: Terminal
 
-
-Navigate to the Storyboard to explore the UI
-
-
-Use the Assistant Editor to view related Swift code
-
-
-Click the Run (▶) button to build and simulate the app
-
-
-
-## 💻 How to Run Swift Code Files
-
-You can run standalone Swift files using:
-
-👉 Option 1: Xcode
-
-
-Open the file in Xcode
-
-
-Run it inside a project or Playground
-
-
-👉 Option 2: Terminal
-
-
+```bash
 swift filename.swift
-
-
-
-## ⚠️ Requirements
-
-
-🍎 macOS (Required for Xcode projects)
-
-
-
-🛠 Xcode installed
-
-
-⚡ Swift compiler (for CLI execution)
-
-
-
-## 📌 Notes
-
-
-Xcode projects only run on macOS
-
-
-Swift files can run on macOS or Linux (with Swift installed)
-
-
