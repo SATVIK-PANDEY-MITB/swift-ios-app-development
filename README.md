@@ -4,7 +4,7 @@ Playground labs, exercises, and UIKit app projects from a two-semester **Swift &
 
 The repository follows the path of the course: Swift fundamentals in Playgrounds first, then small iOS apps built with UIKit and storyboards in Xcode.
 
-**Contents:** [About](#about) · [App projects](#app-projects) · [Course modules](#course-modules) · [Skills and concepts](#skills-and-concepts) · [Getting started](#getting-started) · [Acknowledgements](#acknowledgements) · [Author](#author)
+**Contents:** [About](#about) · [App projects](#app-projects) · [Course modules](#course-modules) · [Skills and concepts](#skills-and-concepts) · [Getting started](#getting-started) · [Author](#author)
 
 ## About
 
@@ -33,6 +33,8 @@ Each folder contains its own Xcode project.
 ## Course modules
 
 The labs are Swift Playgrounds with several exercise pages each. Many of the "App Exercise" pages apply a topic to a fitness-tracking scenario. Some pages contain only the original prompt or starter code.
+
+The Playground labs are based on exercise material copyrighted by Apple Inc. The applicable terms are in the `License.txt` file inside each Playground's `Resources` folder.
 
 ### [1 - Getting Started 2](1%20-%20Getting%20Started%202/)
 
@@ -126,17 +128,6 @@ swift "1 - Getting Started 2/3 - Operators/Lab - Operators.playground/Pages/1. E
 ```
 
 This does not work for the UIKit apps or for pages that import UIKit, such as those in the Guard lab. Open those in Xcode.
-
-## Acknowledgements
-
-Sincere thanks to the faculty whose mentorship and support shaped this learning experience:
-
-- [Dr. Shilpa Ankalaki](https://www.linkedin.com/in/dr-shilpa-ankalaki-70843612a/)
-- [Dr. Gauri Kalnoor](https://www.linkedin.com/in/dr-gauri-kalnoor-00b41022/)
-- [Dr. Gururaj H L](https://www.linkedin.com/in/dr-gururaj-h-l-92513539/)
-- The faculty at Manipal Institute of Technology, Bengaluru
-
-The Playground labs are based on exercise material copyrighted by Apple Inc. The applicable terms are in the `License.txt` file inside each Playground's `Resources` folder.
 
 ## Author
 
