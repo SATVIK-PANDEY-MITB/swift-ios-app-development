@@ -1,4 +1,4 @@
-# Swift & iOS Projects and Codes
+# Swift & iOS Coursework
 
 Playground labs, exercises, and UIKit app projects from a two-semester **Swift & iOS App Development** program at **Manipal Institute of Technology, Bengaluru**.
 
@@ -89,8 +89,8 @@ Xcode and iOS Simulator require **macOS**. On other platforms you can still read
 ### Clone the repository
 
 ```bash
-git clone https://github.com/SATVIK-PANDEY-MITB/Swift_iOS_Projects_and_Codes.git
-cd Swift_iOS_Projects_and_Codes
+git clone https://github.com/SATVIK-PANDEY-MITB/swift-ios-coursework.git
+cd swift-ios-coursework
 ```
 
 ### Run an app project
