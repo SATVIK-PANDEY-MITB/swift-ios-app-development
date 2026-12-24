@@ -1,21 +1,21 @@
-# Swift & iOS Coursework
+# Swift & iOS App Development
 
-Playground labs, exercises, and UIKit app projects from a two-semester **Swift & iOS App Development** program at **Manipal Institute of Technology, Bengaluru**.
+Hands-on Playground labs, exercises, and UIKit app projects from a two-semester **Swift & iOS App Development** program at **Manipal Institute of Technology, Bengaluru**.
 
-The repository follows the path of the course: Swift fundamentals in Playgrounds first, then small iOS apps built with UIKit and storyboards in Xcode.
+The repository follows the path of the program: Swift fundamentals in Playgrounds first, then small iOS apps built with UIKit and storyboards in Xcode.
 
-**Contents:** [About](#about) · [App projects](#app-projects) · [Course modules](#course-modules) · [Skills and concepts](#skills-and-concepts) · [Getting started](#getting-started) · [Author](#author)
+**Contents:** [About](#about) · [App projects](#app-projects) · [Learning modules](#learning-modules) · [Skills and concepts](#skills-and-concepts) · [Getting started](#getting-started) · [Author](#author)
 
 ## About
 
 The program was a hands-on introduction to native iOS development, taught through structured lab sessions, coding exercises, and app-building activities. It covered Swift, Swift Playgrounds, Xcode, and SwiftUI, along with user interface design, application workflows, and app architecture.
 
-This repository keeps that coursework in one place, as a record of the learning process and a reference for anyone starting out with Swift. These are learning projects rather than production apps.
+This repository keeps that work in one place, as a record of the learning process and a reference for anyone starting out with Swift. These are learning projects rather than production apps.
 
 | Material | Count | Format |
 | --- | --- | --- |
 | App projects | 6 | Xcode projects (UIKit + storyboards) |
-| Course modules | 3 | 15 Swift Playgrounds and 1 debugging project |
+| Learning modules | 3 | 15 Swift Playgrounds and 1 debugging project |
 
 ## App projects
 
@@ -30,7 +30,7 @@ Each folder contains its own Xcode project.
 | [Segues](Segues/) | Three-screen exercise in presenting screens and returning to an earlier one. | Storyboard segues, unwind segues |
 | [Calculator](Calculator/) | Calculator keypad and display layout. This is an interface-building exercise; the arithmetic is not implemented. | Nested stack views, storyboard layout |
 
-## Course modules
+## Learning modules
 
 The labs are Swift Playgrounds with several exercise pages each. Many of the "App Exercise" pages apply a topic to a fitness-tracking scenario. Some pages contain only the original prompt or starter code.
 
@@ -80,7 +80,7 @@ The Playground labs are based on exercise material copyrighted by Apple Inc. The
 
 **Also studied during the program**
 
-- **SwiftUI:** part of the wider coursework. The apps in this repository use UIKit.
+- **SwiftUI:** part of the wider program. The apps in this repository use UIKit.
 
 ## Getting started
 
@@ -89,8 +89,8 @@ Xcode and iOS Simulator require **macOS**. On other platforms you can still read
 ### Clone the repository
 
 ```bash
-git clone https://github.com/SATVIK-PANDEY-MITB/swift-ios-coursework.git
-cd swift-ios-coursework
+git clone https://github.com/SATVIK-PANDEY-MITB/swift-ios-app-development.git
+cd swift-ios-app-development
 ```
 
 ### Run an app project
