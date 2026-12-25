@@ -4,7 +4,7 @@ Hands-on Playground labs, exercises, and UIKit app projects from a two-semester 
 
 The repository follows the path of the program: Swift fundamentals in Playgrounds first, then small iOS apps built with UIKit and storyboards in Xcode.
 
-**Contents:** [About](#about) · [App projects](#app-projects) · [Learning modules](#learning-modules) · [Skills and concepts](#skills-and-concepts) · [Getting started](#getting-started) · [Author](#author)
+**Contents:** [About](#about) · [App projects](#app-projects) · [Learning modules](#learning-modules) · [Skills and concepts](#skills-and-concepts) · [Getting started](#getting-started) · [License](#license) · [Author](#author)
 
 ## About
 
@@ -128,6 +128,12 @@ swift "1 - Getting Started 2/3 - Operators/Lab - Operators.playground/Pages/1. E
 ```
 
 This does not work for the UIKit apps or for pages that import UIKit, such as those in the Guard lab. Open those in Xcode.
+
+## License
+
+My own code and documentation in this repository are available under the [MIT License](LICENSE).
+
+The license does not replace the terms of material from Apple Inc. The Playground labs keep the `License.txt` file in their `Resources` folders, and the `FirstTimeDebugging` project and the Apple Pie tree artwork also remain under their original terms.
 
 ## Author
 
